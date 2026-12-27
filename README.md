@@ -1,15 +1,15 @@
 ## DCIT 201 Assignment 1: Object-Orinted programming in Java
 ** Name: Noble Ekpe Thompson
 ** Student ID: 22444775
-** GitHub Repository Link:
+** GitHub Repository Link:https://github.com/McStonesRobotics/dcit201-assignment1-java-22444775
 
 ## QUESTION 1: ENCAPSULATION
-HOW TO RUN
+HOW TO RUN:
 1. Open the VS Code terminal and navigate to the Question 1 folder: cd q1-encapsulation.
 2. Compile the java files: javac *.java.
 3. Run the test program: java WalletTest
 
-PROGRAM OUTPUT
+PROGRAM OUTPUT:
 ==== MOBILE MONEY WALLET TEST ====
 
 1. Valid deposit:
@@ -48,7 +48,7 @@ Troy Dax (020****213): GHS 500.00
  Transactions in Tom's wallet:4
  Transactions in Troy's wallet:1
 
-EXPLANATION 
+EXPLANATION: 
 1. Why does the class have no setBalance()?
 The class does not have a setBalance() method because the balance should not be changed directly from outside the class. Instead, all changes must happen through methods such as deposit(), withdraw() and transfer(). These methods check the rules before changing the balance. This protects the wallet from unauthorized or incorrect changes.
 
@@ -60,12 +60,12 @@ If balance were public, any other class could change it directly without followi
 
 
 ## QUESTION 2: IHERITANCE
-HOW TO RUN
+HOW TO RUN:
 1. Open the VS Code terminal and navigate to the Question 2 folder: cd q2-inheritance.
 2. Compile the java files: javac *.java.
 3. Run the test program: java VehicleTest
 
-PROGRAM OUTPUT
+PROGRAM OUTPUT:
 TRANSPORT FARE TEST
 Journey Distance: 20.0km
 ===================================
@@ -82,7 +82,7 @@ Reg: GT-3456-26 | Capacity: 30 | Company: VIP Transport | Wi-fi: Yes
 Fare: GHS90.00
 ==============================
 
-EXPLANATION
+EXPLANATION:
 Taxi.java:28: error: getRegistrationNumber() in Taxi cannot override getRegistrationNumber() in Vehicle
     public String getRegistrationNumber(){
                   ^
@@ -98,12 +98,12 @@ Vehicle
 
 
 ## QUESTION 3: POLYMORPHISM
-HOW TO RUN
+HOW TO RUN:
 1. Open the VS Code terminal and navigate to the Question 3 folder: cd q3-polymorphism.
 2. Compile the java files: javac *.java.
 3. Run the test program: java PayrollTest
 
-PROGRAM OUTPUT
+PROGRAM OUTPUT:
 STAFF PAYROLL SYSTEM
 ----------------------------------------
 Staff ID: STAFF001 | Name: Scott McCall | Role: Salaried | Pay: GHS 4000.00
@@ -123,7 +123,7 @@ Total Payroll: GHS 11200.00
 10% Bonus: GHS 250.00
 15% Bonus: GHS 375.00
 
-EXPLANATION
+EXPLANATION:
 Compile-time Polymorphism
 
 Compile-time polymorphism is demonstrated through method overloading in the Payroll class. The calculateBonus() method has two versions: one accepts an Employee object and calculates a 10% bonus, while the other accepts an Employee object and a percentage to calculate a customised bonus. Java selects the correct method based on the arguments supplied.
@@ -138,12 +138,12 @@ All employee objects are stored in an Employee[] array. Although the array's ref
 
 
 ## QUESTION 4: ABSTRACTION
-HOW TO RUN
+HOW TO RUN:
 1. Open the VS Code terminal and navigate to the Question 4 folder: cd q4-abstraction.
 2. Compile the java files: javac *.java.
 3. Run the test program: java NotificationTest
 
-PROGRAM OUTPUT
+PROGRAM OUTPUT:
 STUDENT NOTIFICATION SERVICE
 ----------------------------------------
 SENT via SMS | Recipient: 0241234567 | Message: Your registration deadline is ... | Cost: GHS 0.05
@@ -159,7 +159,7 @@ SMS scheduled for 0241234567 at 2026-12-30 09:00
 Email scheduled for student@example.com at 2026-12-30 09:00
 SMS scheduled for 0247654321 at 2026-12-30 09:00
 
-EXPLANATION
+EXPLANATION:
 NotificationTest.java:56: error: Notification is abstract; cannot be instantiated
         Notification test = new Notification(
                             ^
